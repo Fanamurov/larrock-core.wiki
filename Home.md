@@ -3,18 +3,18 @@ LarrockCMS - это CMS основанная на php-фреймворке Larav
 Распространяется под лицензией GPL. При использовании CMS вы обязаны указать ее название в своем проекте.
 
 Компоненты поставляемые вместе с главным пакетом larrock-core:
-*fanamurov/larrock-menu
-*fanamurov/larrock-users
-*fanamurov/larrock-pages
-*fanamurov/larrock-blocks
-*fanamurov/larrock-contact
-*fanamurov/larrock-admin-seo
-*fanamurov/larrock-admin-search
+* fanamurov/larrock-menu
+* fanamurov/larrock-users
+* fanamurov/larrock-pages
+* fanamurov/larrock-blocks
+* fanamurov/larrock-contact
+* fanamurov/larrock-admin-seo
+* fanamurov/larrock-admin-search
 
 Другие компоненты:
-*fanamurov/larrock-catalog
-*fanamurov/larrock-cart
-*fanamurov/larrock-discount
-*fanamurov/larrock-feed
-*fanamurov/larrock-reviews
-*fanamurov/larrock-wizard
+* fanamurov/larrock-catalog
+* fanamurov/larrock-cart
+* fanamurov/larrock-discount
+* fanamurov/larrock-feed
+* fanamurov/larrock-reviews
+* fanamurov/larrock-wizard

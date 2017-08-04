@@ -3,6 +3,7 @@
 ### Создание поля:
 
 В конструкторе компонента
+    
     $this->addRows()
 
     protected function addRows()

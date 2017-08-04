@@ -10,8 +10,8 @@
 
     protected function addRows()
     {
-        $row = new FormInput('title', 'Название товара');
-        $this->rows['title'] = $row->setValid('max:255|required')->setTypo();
+        $row = new FormInput('имя поля в БД', 'Название поля');
+        $this->rows['имя поля в БД'] = $row->методы FBElement настройки поля;
 
         //other rows
         return $this;

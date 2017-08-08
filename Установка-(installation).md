@@ -1,6 +1,5 @@
 # Laravel Larrock CMS
 
----
 CMS for Laravel framework v. >= 5.4
 
 ## Core and main components:

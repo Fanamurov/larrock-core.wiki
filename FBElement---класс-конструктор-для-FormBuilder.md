@@ -26,22 +26,22 @@
 
 ### Методы конкретных полей
 Классы реализующие добавление полей наследуются и могут расширять базовый класс
-FormTextarea, FormInput
+
+**FormTextarea, FormInput**
 * setTypo() - включить возможность типографить текст внутри поля
 
-FormTextarea
+**FormTextarea**
 * setNotEditor() - отключить редактор для редактирования поля
 
-FormTags, FormTagsCreate, FormTagsRole, FormCatalogItems, FormCategory
+**FormTags, FormTagsCreate, FormTagsRole, FormCatalogItems, FormCategory**
 * setMaxItems($max = null) - установить максимально доступное для выбора/сохранения количество значений
 
-FormCatalogItems
+**FormCatalogItems**
 * setOptions($options) - передача массива со значениями полей в виде ассоциативного массива в виде ключ:значение (имя значения поля для сохранения:выводимое значение для пользователя)
-* setModelLink($link_name, $link_key) - указание имени модели обрабатывающей поле и relation-метод для получения значений поля
 
-FromCheckbox
+**FromCheckbox**
 * setChecked() - поле по-умолчанию нажато
 
-FormSelect, FormSelectKey
+**FormSelect, FormSelectKey**
 * setOptions($options) - передача массива со значениями полей в виде ассоциативного массива в виде ключ:значение (имя значения поля для сохранения:выводимое значение для пользователя)
-* setOptionsTitle($row)
+* setOptionsTitle($row) - какое значение из массива options показывать пользователям (например, сохраняем по id, а показываем title из материала по setConnect())

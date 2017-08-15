@@ -33,7 +33,12 @@
 
 ## Например (переназначение конфига компонента LarrockFeed):
 
-Добавим в компонент Feed новое поле status
+### Добавим в компонент Feed новое поле status
+
+**Добавляем в таблицу БД компонента feed новое поле status**
+
+    ALTER TABLE `feed`
+    ADD `status` varchar(191) COLLATE 'utf8mb4_unicode_ci' NOT NULL AFTER `active`;
 
 **app/Components/FeedComponent.php**
 
@@ -54,11 +59,14 @@
         protected function addAdditionalRows()
         {
             $row = new FormSelect('status', 'Статус вакансии');
-            $this->rows['status'] = $row->setOptions(['Свободна', 'Закрыта']);
+            $this->rows['status'] = $row->setOptions(['Свободна', 'Закрыта'])->setDefaultValue('Свободна')->setFillable();
     
             return $this;
         }
     }
+
+Примечание:
+Метод setFillable() обязателен, если вы хотите сделать автоматическое сохранение данных поля в таблицу БД компонента.
 
 
 **config/larrock.php**

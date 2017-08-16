@@ -14,10 +14,19 @@
      - LarrockMenu (core)
          - [Установка](https://github.com/Fanamurov/larrock-core/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-LarrockMenu)
      - LarrockUsers (core)
+         - Установка
      - LarrockBlocks (core)
+         - Установка
+         - Вывод блоков в шаблоне (AddBlocksTemplate Middleware)
      - LarrockContact (core)
+         - Установка
+         - Вывод форм
      - LarrockAdminSeo (core)
+         - Установка
+         - Вывод seo-данных
      - LarrockAdminSearch (core)
+         - Установка
+         - Настройка компонентов для поиска внутри админки
      - LarrockFeed
          - [Установка](https://github.com/Fanamurov/larrock-core/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-LarrockFeed)
      - LarrockCategory

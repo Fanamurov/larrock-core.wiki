@@ -1,20 +1,38 @@
-LarrockCMS - это CMS основанная на php-фреймворке Laravel поставляемая в формате composer-пакетов.
-
-Распространяется под лицензией GPL. При использовании CMS вы обязаны указать ее название в своем проекте.
-
-Компоненты поставляемые вместе с главным пакетом larrock-core:
-* fanamurov/larrock-menu
-* fanamurov/larrock-users
-* fanamurov/larrock-pages
-* fanamurov/larrock-blocks
-* fanamurov/larrock-contact
-* fanamurov/larrock-admin-seo
-* fanamurov/larrock-admin-search
-
-Другие компоненты:
-* fanamurov/larrock-catalog
-* fanamurov/larrock-cart
-* fanamurov/larrock-discount
-* fanamurov/larrock-feed
-* fanamurov/larrock-reviews
-* fanamurov/larrock-wizard
+ - [LarrockCMS](https://github.com/Fanamurov/larrock-core/wiki)
+ - Установка
+     - [LarrockCore (ядро)](https://github.com/Fanamurov/larrock-core/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%28installation%29)
+ - Основы
+     - [Components (Компоненты)](https://github.com/Fanamurov/larrock-core/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82%D1%8B-%28Components%29)
+     - [Переназначение настроек компонентов (изменение Component и Model)](https://github.com/Fanamurov/larrock-core/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D0%BD%D0%B0%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BA-%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82%D0%BE%D0%B2-%28%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-Component-%D0%B8-Model%29)
+ - [FormBuilder - конструктор полей](https://github.com/Fanamurov/larrock-core/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D0%BD%D0%B0%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BA-%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82%D0%BE%D0%B2-%28%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-Component-%D0%B8-Model%29)
+     - [Методы / типы полей](https://github.com/Fanamurov/larrock-core/wiki/FormBuilder)
+     - [FBElement класс конструктор полей](https://github.com/Fanamurov/larrock-core/wiki/FBElement---%D0%BA%D0%BB%D0%B0%D1%81%D1%81-%D0%BA%D0%BE%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D0%BE%D1%80-%D0%B4%D0%BB%D1%8F-FormBuilder)
+     - [Метод addRows(). Создание полей компонента при помощи FormBuilder](https://github.com/Fanamurov/larrock-core/wiki/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4-addRows%28%29.-%D0%A1%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%BE%D0%BB%D0%B5%D0%B9-%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82%D0%B0-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-FormBuilder)
+ - Компоненты
+     - [LarrockPages (core)](https://github.com/Fanamurov/larrock-core/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82-LarrockPages)
+         - [Установка](https://github.com/Fanamurov/larrock-core/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-LarrockPages)
+     - LarrockMenu (core)
+     - LarrockUsers (core)
+     - LarrockBlocks (core)
+     - LarrockContact (core)
+     - LarrockAdminSeo (core)
+     - LarrockAdminSearch (core)
+     - LarrockFeed
+         - [Установка](https://github.com/Fanamurov/larrock-core/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-LarrockFeed)
+     - LarrockCategory
+          - [Установка](https://github.com/Fanamurov/larrock-core/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-LarrockCategory)
+     - LarrockCatalog
+         - [Установка](https://github.com/Fanamurov/larrock-core/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-LarrockCatalog)
+     - LarrockCart
+         - [Установка](https://github.com/Fanamurov/larrock-core/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-LarrockCart)
+     - LarrockDiscount
+         - [Установка](https://github.com/Fanamurov/larrock-core/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-LarrockDiscount)
+     - LarrockWizard
+          - [Установка](https://github.com/Fanamurov/larrock-core/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-LarrockWizard)
+     - LarrockReviews
+         - [Установка](https://github.com/Fanamurov/larrock-core/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-LarrockReviews)
+ - Middleware
+     - [Вывод меню на фронт (Компонент LarrockMenu)](https://github.com/Fanamurov/larrock-core/wiki/%D0%92%D1%8B%D0%B2%D0%BE%D0%B4-%D0%BC%D0%B5%D0%BD%D1%8E-%D0%BD%D0%B0-%D1%84%D1%80%D0%BE%D0%BD%D1%82-%28%D0%9A%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82-LarrockMenu%29)
+     - [Вывод меню в админке (AdminMenu Core Middleware)](https://github.com/Fanamurov/larrock-core/wiki/AdminMenu-Core-Middleware)
+     - [Вывод данных SEO-плагина (GetSeo Middleware)](https://github.com/Fanamurov/larrock-core/wiki/%D0%98%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-GetSeo-Middleware)
+     - [Сохранение данных плагинов (SaveAdminPluginsData Core Middleware)](https://github.com/Fanamurov/larrock-core/wiki/SaveAdminPluginsData-Core-Middleware)

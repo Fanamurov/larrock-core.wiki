@@ -14,13 +14,13 @@
   composer require fanamurov/larrock-feed
   ```
 
-4. Add the ServiceProvider to the providers array in app/config/app.php
+3. Add the ServiceProvider to the providers array in app/config/app.php
   ```
   //LARROCK COMPONENT FEED DEPENDS
   \Larrock\ComponentFeed\LarrockComponentFeedServiceProvider::class
   ```
 
-5. Publish views, migrations etc.
+4. Publish views, migrations etc.
   ```sh
   $ php artisan vendor:publish
   ```
@@ -28,18 +28,11 @@
   ```sh
   $ php artisan vendor:publish --provider="Larrock\ComponentFeed\LarrockComponentFeedServiceProvider"
   ```
-       
-6. Run artisan command:
-  ```sh
-  $ php artisan larrock:check
-  ```
-  And follow the tips for setting third-party dependencies
   
-  
-7. Run migrations
+5. Run migrations
   ```sh
   $ php artisan migrate
   ```
 
-##START
+## START
 http://yousite/admin/feed

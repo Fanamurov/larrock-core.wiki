@@ -18,9 +18,9 @@
      - LarrockAdminSeo (core)
      - LarrockAdminSearch (core)
      - LarrockFeed
-         - [LarrockFeed](https://github.com/Fanamurov/larrock-core/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-LarrockFeed)
+         - [Установка](https://github.com/Fanamurov/larrock-core/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-LarrockFeed)
      - LarrockCategory
-          - [LarrockCategory](https://github.com/Fanamurov/larrock-core/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-LarrockCategory)
+          - [Установка](https://github.com/Fanamurov/larrock-core/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-LarrockCategory)
      - LarrockCatalog
          - [Установка](https://github.com/Fanamurov/larrock-core/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-LarrockCatalog)
      - LarrockCart

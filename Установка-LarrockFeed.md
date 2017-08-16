@@ -1,7 +1,3 @@
-# Laravel Larrock CMS :: Feed Component
-
----
-
 #### Depends
 - fanamurov/larrock-core
 - fanamurov/larrock-category

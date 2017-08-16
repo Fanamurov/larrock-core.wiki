@@ -32,11 +32,11 @@ $ php artisan vendor:publish --provider="Maatwebsite\Excel\ExcelServiceProvider"
 ```
 
 
-##START
+## START
 Load .xlsx file, сonfigure import and import
 http://yousite/admin/wizard
 
-##ARTISAN COMMANDS
+## ARTISAN COMMANDS
 Start import (clear catalog and import loaded .xlsx)
 ```sh
 $ php artisan wizard:import

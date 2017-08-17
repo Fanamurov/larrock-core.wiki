@@ -6,7 +6,7 @@
 
 В шаблоне вывода шарятся переменные с контентом (коллекция данных) блока по его url. Например: {{ $block_main }}. Для вывода блока удобнее всего использовать:
 
-    @if(isset($h1))
+    @if(isset($block_main))
         @include('larrock::front.modules.html.text', ['data' => $block_main])
     @endif
 

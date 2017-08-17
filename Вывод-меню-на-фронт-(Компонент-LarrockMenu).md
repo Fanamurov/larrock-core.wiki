@@ -1,4 +1,4 @@
-## Компонент LarrockMenu
+Составная часть компонента LarrockMenu
 
 Редактирование пунктов меню: [/admin/menu](/admin/menu)
 

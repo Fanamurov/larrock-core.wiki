@@ -52,3 +52,5 @@
      - [Вывод данных SEO-плагина (GetSeo Middleware)](https://github.com/Fanamurov/larrock-core/wiki/%D0%98%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-GetSeo-Middleware)
      - [Сохранение данных плагинов (SaveAdminPluginsData Core Middleware)](https://github.com/Fanamurov/larrock-core/wiki/SaveAdminPluginsData-Core-Middleware)
      - [Вывод блоков в шаблоне (AddBlocksTemplate Middleware)](https://github.com/Fanamurov/larrock-core/wiki/%D0%92%D1%8B%D0%B2%D0%BE%D0%B4-%D0%B1%D0%BB%D0%BE%D0%BA%D0%BE%D0%B2-%D0%B2-%D1%88%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD%D0%B5-%28AddBlocksTemplate-Middleware%29)
+ - First steps (первые шаги)
+   - [Роуты (routes)](https://github.com/Fanamurov/larrock-core/wiki/%D0%A0%D0%BE%D1%83%D1%82%D1%8B-%28routes%29)

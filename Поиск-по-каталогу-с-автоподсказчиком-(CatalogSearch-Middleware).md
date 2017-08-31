@@ -10,8 +10,8 @@
     ```
 
 2. Вывод шаблона модуля:
-```php
-@if(file_exists(base_path(). '/vendor/fanamurov/larrock-catalog'))
-	@include('larrock::front.modules.search.catalog-autocomplite')
-@endif
-```
+    ```php
+    @if(file_exists(base_path(). '/vendor/fanamurov/larrock-catalog'))
+	    @include('larrock::front.modules.search.catalog-autocomplite')
+    @endif
+    ```

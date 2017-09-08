@@ -1,6 +1,6 @@
 [![Latest Stable Version](https://poser.pugx.org/fanamurov/larrock-smartbanners/version)](https://packagist.org/packages/fanamurov/larrock-smartbanners) [![Total Downloads](https://poser.pugx.org/fanamurov/larrock-smartbanners/downloads)](https://packagist.org/packages/fanamurov/larrock-smartbanners) [![License](https://poser.pugx.org/fanamurov/larrock-smartbanners/license)](https://packagist.org/packages/fanamurov/larrock-smartbanners)
 
-Компонент используется только внутри студии "Март" в Хабаровске. 
+Компонент используется только внутри студии "Март" в Хабаровске. Выполняет роль клиента баннерообменной сети. 
 
 ## Установка компонента LarrockSmartbanners
 ```sh

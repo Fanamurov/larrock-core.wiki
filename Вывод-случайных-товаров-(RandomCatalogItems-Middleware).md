@@ -15,3 +15,23 @@
 		@include('larrock::front.modules.list.random_catalog_items', $RandomCatalogItems)
 	@endif
 	```
+
+##  Конфигурация модуля
+Изменение количества выводимых товаров:
+Создайте файл конфига /config/larrock.php
+```php
+<?php
+
+return [
+    'catalog' => [
+        'RandomCatalogItems' => [
+	        'items' => 3,
+	        'categories' => [1,2,3, ...],
+	        'level' => 3
+        ]
+    ]
+];
+```
+**items** - количество выводимых товаров. По-умолчанию: 3.
+**categories** - разделы для выбора товаров (опционально). По-умолчанию: все опубликованные.
+**level** - уровень раздела каталога для выборки товаров (опционально). По-умолчанию: 3.

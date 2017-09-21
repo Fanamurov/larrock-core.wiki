@@ -1,7 +1,3 @@
-# Laravel Larrock CMS :: Reviews Component
-
----
-
 #### Depends
 - fanamurov/larrock-core
 - fanamurov/larrock-users

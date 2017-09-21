@@ -1,7 +1,3 @@
-# Laravel Larrock CMS :: Cart Component
-
----
-
 #### Depends
 - fanamurov/larrock-core
 - fanamurov/larrock-catalog

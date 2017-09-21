@@ -30,9 +30,6 @@
 
 
 ***
-LarrockCMS for **Laravel framework >= 5.5** and **Mysql >=5.7**, **php >= 7.0**
-
-*Other versions: LarrockCMS v.0.1.x for Laravel 5.4, Mysql 5.6, php 7.0*
 
 #### Other depends
 - "php": ">=7.0.0",

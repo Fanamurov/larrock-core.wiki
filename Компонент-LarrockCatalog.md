@@ -1,7 +1,3 @@
-# Laravel Larrock CMS :: Catalog Component
-
----
-
 #### Depends
 - fanamurov/larrock-core
 - fanamurov/larrock-category

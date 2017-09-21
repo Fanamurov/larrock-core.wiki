@@ -52,7 +52,8 @@
 - "socialiteproviders/yandex": "^3.0",
 - "ultraware/roles": "^5.4"
 
-## INSTALL LARROCK CMS
+
+# INSTALL LARROCK CMS
 
 1. Install laravel:
   ```sh

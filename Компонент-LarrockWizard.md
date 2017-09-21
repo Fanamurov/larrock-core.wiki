@@ -1,7 +1,7 @@
-# Laravel Larrock Wizard component
+Import .xlsx price to catalog component for larrockCMS
 
----
-*Import .xlsx price to catalog component for larrockCMS*
+***
+
 
 #### Depends:
   - fanamurov/larrock-core

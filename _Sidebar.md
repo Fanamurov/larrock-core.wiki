@@ -2,18 +2,6 @@
  - First steps (первые шаги)
    - [Роуты (routes)](https://github.com/Fanamurov/larrock-core/wiki/%D0%A0%D0%BE%D1%83%D1%82%D1%8B-%28routes%29)
    - [Генерирование sitemap.xml карты сайта](https://github.com/Fanamurov/larrock-core/wiki/%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-sitemap.xml-%D0%BA%D0%B0%D1%80%D1%82%D1%8B-%D1%81%D0%B0%D0%B9%D1%82%D0%B0)
- - Плагины
-	 - [Плагин addPluginImages (загрузка и вывод изображений)](https://github.com/Fanamurov/larrock-core/wiki/%D0%9F%D0%BB%D0%B0%D0%B3%D0%B8%D0%BD-addPluginImages-%28%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B0-%D0%B8-%D0%B2%D1%8B%D0%B2%D0%BE%D0%B4-%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9%29)
-	 - [Плагин addPluginFiles (загрузка и вывод файлов)](https://github.com/Fanamurov/larrock-core/wiki/%D0%9F%D0%BB%D0%B0%D0%B3%D0%B8%D0%BD-addPluginFiles-%28%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B0-%D0%B8-%D0%B2%D1%8B%D0%B2%D0%BE%D0%B4-%D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%29) 
- - Основы
-     - [Components (Компоненты)](https://github.com/Fanamurov/larrock-core/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82%D1%8B-%28Components%29)
-     - [Переназначение настроек компонентов (изменение Component и Model)](https://github.com/Fanamurov/larrock-core/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D0%BD%D0%B0%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BA-%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82%D0%BE%D0%B2-%28%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-Component-%D0%B8-Model%29)
-     - [Переназначение контроллеров компонентов](https://github.com/Fanamurov/larrock-core/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D0%BD%D0%B0%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D0%BB%D0%B5%D1%80%D0%BE%D0%B2-%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82%D0%BE%D0%B2)
-     - [Добавление панелей компонентов на Dashboard](https://github.com/Fanamurov/larrock-core/wiki/%D0%94%D0%BE%D0%B1%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B0%D0%BD%D0%B5%D0%BB%D0%B5%D0%B9-%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-Dashboard)
- - [FormBuilder - конструктор полей](https://github.com/Fanamurov/larrock-core/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D0%BD%D0%B0%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BA-%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82%D0%BE%D0%B2-%28%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-Component-%D0%B8-Model%29)
-     - [Методы / типы полей](https://github.com/Fanamurov/larrock-core/wiki/FormBuilder)
-     - [FBElement класс конструктор полей](https://github.com/Fanamurov/larrock-core/wiki/FBElement---%D0%BA%D0%BB%D0%B0%D1%81%D1%81-%D0%BA%D0%BE%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D0%BE%D1%80-%D0%B4%D0%BB%D1%8F-FormBuilder)
-     - [Метод addRows(). Создание полей компонента при помощи FormBuilder](https://github.com/Fanamurov/larrock-core/wiki/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4-addRows%28%29.-%D0%A1%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%BE%D0%BB%D0%B5%D0%B9-%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82%D0%B0-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-FormBuilder)
  - Компоненты
      - [LarrockPages (core)](https://github.com/Fanamurov/larrock-core/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82-LarrockPages)
      - [LarrockMenu (core)](https://github.com/Fanamurov/larrock-core/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82-LarrockMenu)
@@ -41,6 +29,18 @@
           - [Процесс импорта прайса, редактирование прайса](https://github.com/Fanamurov/larrock-core/wiki/%D0%9F%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81-%D0%B8%D0%BC%D0%BF%D0%BE%D1%80%D1%82%D0%B0-%D0%BF%D1%80%D0%B0%D0%B9%D1%81%D0%B0,-%D1%80%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D1%80%D0%B0%D0%B9%D1%81%D0%B0)
      - [LarrockReviews](https://github.com/Fanamurov/larrock-core/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82-LarrockReviews)
      - [LarrockSmartbanners](https://github.com/Fanamurov/larrock-core/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82-LarrockSmartbanners)
+ - Плагины
+	 - [Плагин addPluginImages (загрузка и вывод изображений)](https://github.com/Fanamurov/larrock-core/wiki/%D0%9F%D0%BB%D0%B0%D0%B3%D0%B8%D0%BD-addPluginImages-%28%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B0-%D0%B8-%D0%B2%D1%8B%D0%B2%D0%BE%D0%B4-%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9%29)
+	 - [Плагин addPluginFiles (загрузка и вывод файлов)](https://github.com/Fanamurov/larrock-core/wiki/%D0%9F%D0%BB%D0%B0%D0%B3%D0%B8%D0%BD-addPluginFiles-%28%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B0-%D0%B8-%D0%B2%D1%8B%D0%B2%D0%BE%D0%B4-%D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%29) 
+ - Основы
+     - [Components (Компоненты)](https://github.com/Fanamurov/larrock-core/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82%D1%8B-%28Components%29)
+     - [Переназначение настроек компонентов (изменение Component и Model)](https://github.com/Fanamurov/larrock-core/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D0%BD%D0%B0%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BA-%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82%D0%BE%D0%B2-%28%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-Component-%D0%B8-Model%29)
+     - [Переназначение контроллеров компонентов](https://github.com/Fanamurov/larrock-core/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D0%BD%D0%B0%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D0%BB%D0%B5%D1%80%D0%BE%D0%B2-%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82%D0%BE%D0%B2)
+     - [Добавление панелей компонентов на Dashboard](https://github.com/Fanamurov/larrock-core/wiki/%D0%94%D0%BE%D0%B1%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B0%D0%BD%D0%B5%D0%BB%D0%B5%D0%B9-%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-Dashboard)
+ - [FormBuilder - конструктор полей](https://github.com/Fanamurov/larrock-core/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D0%BD%D0%B0%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BA-%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82%D0%BE%D0%B2-%28%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-Component-%D0%B8-Model%29)
+     - [Методы / типы полей](https://github.com/Fanamurov/larrock-core/wiki/FormBuilder)
+     - [FBElement класс конструктор полей](https://github.com/Fanamurov/larrock-core/wiki/FBElement---%D0%BA%D0%BB%D0%B0%D1%81%D1%81-%D0%BA%D0%BE%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D0%BE%D1%80-%D0%B4%D0%BB%D1%8F-FormBuilder)
+     - [Метод addRows(). Создание полей компонента при помощи FormBuilder](https://github.com/Fanamurov/larrock-core/wiki/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4-addRows%28%29.-%D0%A1%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%BE%D0%BB%D0%B5%D0%B9-%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82%D0%B0-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-FormBuilder)
  - Middlewares
      - [Вывод меню на фронт (AddMenuFront Middleware)](https://github.com/Fanamurov/larrock-core/wiki/%D0%92%D1%8B%D0%B2%D0%BE%D0%B4-%D0%BC%D0%B5%D0%BD%D1%8E-%D0%BD%D0%B0-%D1%84%D1%80%D0%BE%D0%BD%D1%82-%28Middleware-AddMenuFront%29)
      - [Вывод меню в админке (AdminMenu Middleware)](https://github.com/Fanamurov/larrock-core/wiki/AdminMenu-Core-Middleware)

@@ -7,9 +7,9 @@
 ## INSTALL
 
 1. Install larrock-core
-2. Install larrock-contacts
+2. Install larrock-contact
   ```sh
-  composer require fanamurov/larrock-contacts
+  composer require fanamurov/larrock-contact
   ```
 
 4. Publish views, migrations etc.
@@ -18,7 +18,7 @@
   ```
   Or
   ```sh
-  $ php artisan vendor:publish --provider="Larrock\ComponentContacts\LarrockComponentContactsServiceProvider"
+  $ php artisan vendor:publish --provider="Larrock\ComponentContact\LarrockComponentContactServiceProvider"
   ```
 ## Настройка invisible-recaptcha
 [See documentation](https://github.com/albertcht/invisible-recaptcha)

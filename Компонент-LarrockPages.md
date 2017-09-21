@@ -6,7 +6,9 @@
 
 Ссылка на репозиторий: [https://github.com/Fanamurov/larrock-pages](https://github.com/Fanamurov/larrock-pages)
 
-## Установка
+
+***
+
 **Внимание: компонент поставляется вместе с ядром (larrock-core), дополнительная установка не требуется.**
 
 #### Depends

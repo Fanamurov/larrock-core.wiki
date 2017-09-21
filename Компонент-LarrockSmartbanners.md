@@ -2,6 +2,9 @@
 
 Компонент используется только внутри студии "Март" в Хабаровске. Выполняет роль клиента баннерообменной сети. 
 
+***
+
+
 ## Установка компонента LarrockSmartbanners
 ```sh
 composer require fanamurov/larrock-smartbanners

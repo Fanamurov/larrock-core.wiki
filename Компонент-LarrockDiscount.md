@@ -1,7 +1,3 @@
-# Laravel Larrock CMS :: Discount Component
-
----
-
 #### Depends
 - fanamurov/larrock-core
 - fanamurov/larrock-catalog

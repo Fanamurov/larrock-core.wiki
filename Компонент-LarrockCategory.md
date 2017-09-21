@@ -1,7 +1,3 @@
-# Laravel Larrock CMS :: Category Component
-
----
-
 #### Depends
 - fanamurov/larrock-core
 

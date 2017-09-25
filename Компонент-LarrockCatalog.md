@@ -38,6 +38,7 @@ return [
 	    ],
 	
 	    'categoriesView' => 'blocks' //Вид каталога по-умолчанию (blocks или table) 
+		'DefaultItemsOnPage' => 36, //Кол-во товаров на странице раздела по-умолчанию
 	
 		'ShowItemPage' => true, //Если true - показывать ссылки на страницу товара
 	

@@ -37,9 +37,7 @@ return [
 	        'categoriesBlocks' => 'larrock::front.catalog.items-4-3',
 	    ],
 	
-	    'defaults' => [
-	        'categoriesView' => 'blocks' //Вид каталога по-умолчанию (blocks или table) 
-	    ],
+	    'categoriesView' => 'blocks' //Вид каталога по-умолчанию (blocks или table) 
 	
 		'ShowItemPage' => true, //Если true - показывать ссылки на страницу товара
 	

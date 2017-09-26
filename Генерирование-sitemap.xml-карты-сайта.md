@@ -26,3 +26,7 @@ public function createSitemap()
 
 ## Генерация карты сайта:
 Перейдите по ссылке: http://yoursite.com/sitemap.xml
+
+## Редактирование шаблона генерации карты
+Файл шаблона: **larrock::front.sitemap**
+Роут на карту прописан в **routes.php** у компонента **LarrockCore**

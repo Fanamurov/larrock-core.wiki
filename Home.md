@@ -109,6 +109,21 @@
     $this->filesystem->disk($media->disk)->delete($pathGenerator->getPath($media) .'/'. $media->file_name);
   }
   ```
+
+8. Add Alerts package (/config/app.php)
+```php
+'providers' => [
+    ...
+    \Prologue\Alerts\AlertsServiceProvider::class,
+    ...
+]
+
+'aliases' => [
+    ...
+    'Alert' => \Prologue\Alerts\Facades\Alert::class,
+    ...
+]
+```
   
 ### ASSETS: BOWER COMPONENTS FOR TEMPLATES
 ```sh

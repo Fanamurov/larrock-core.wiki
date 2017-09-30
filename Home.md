@@ -57,7 +57,7 @@
 
 1. Install laravel:
   ```sh
-  $ composer create-project --prefer-dist laravel/laravel larrock
+  $ composer create-project --prefer-dist laravel/laravel=5.5.* larrock
   ```
 
 2. Install Larrock core over Laravel:

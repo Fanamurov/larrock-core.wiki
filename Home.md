@@ -62,7 +62,7 @@
 
 2. Install Larrock core over Laravel:
   ```sh
-  $ cd /larrock
+  $ cd larrock
   $ composer require fanamurov/larrock-core
   ```
 

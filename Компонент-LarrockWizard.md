@@ -12,7 +12,10 @@ Import .xlsx price to catalog component for larrockCMS
 
 ## INSTALL
 
-1.Install larrock-core, larrock-catalog, larrock-category
+1. Install larrock-catalog
+  ```sh
+  composer require fanamurov/larrock-catalog
+  ```
 
 2.Add service providers (config/app.php)
 ```php

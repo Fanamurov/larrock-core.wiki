@@ -66,19 +66,35 @@
   $ composer require fanamurov/larrock-core
   ```
 
-3. Publish views, migrations etc.
+3. Add Alerts and Role package (/config/app.php)
+  ```php
+  'providers' => [
+    ...
+    \Prologue\Alerts\AlertsServiceProvider::class,
+    Ultraware\Roles\RolesServiceProvider::class,
+    ...
+  ]
+  
+  'aliases' => [
+      ...
+      'Alert' => \Prologue\Alerts\Facades\Alert::class,
+      ...
+  ]
+  ```
+
+4. Publish views, migrations etc.
   ```sh
   $ php artisan vendor:publish
   ```
        
-4. Run artisan command:
+5. Run artisan command:
   ```sh
   $ php artisan larrock:check
   ```
   And follow the tips for setting third-party dependencies
   
   
-5. Run Larrock migrations
+6. Run Larrock migrations
   Laravel 5.4: Specified key was too long error (https://laravel-news.com/laravel-5-4-key-too-long-error)
   **AppServiceProvider.php**
   
@@ -109,21 +125,6 @@
     $this->filesystem->disk($media->disk)->delete($pathGenerator->getPath($media) .'/'. $media->file_name);
   }
   ```
-
-8. Add Alerts package (/config/app.php)
-```php
-'providers' => [
-    ...
-    \Prologue\Alerts\AlertsServiceProvider::class,
-    ...
-]
-
-'aliases' => [
-    ...
-    'Alert' => \Prologue\Alerts\Facades\Alert::class,
-    ...
-]
-```
   
 ### ASSETS: BOWER COMPONENTS FOR TEMPLATES
 ```sh

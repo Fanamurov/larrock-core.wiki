@@ -12,6 +12,14 @@ Import .xlsx price to catalog component for larrockCMS
 
 ## INSTALL
 
+**Warning!**
+change main project composer.json (laravel), add: 
+```
+    "minimum-stability": "dev",
+    "prefer-stable" : true
+```
+Because used fork Laravel-5-Generators-Extended
+
 1. Install larrock-wizard
   ```sh
   composer require fanamurov/larrock-wizard
@@ -57,7 +65,3 @@ $ php artisan wizard:sheet --sheet={number sheet}
 
  - The file for import must be only one
  - The file must be in the directory '/resources/wizard'
-
-## WORK WITH LARAVEL 5.4
-https://github.com/laracasts/Laravel-5-Generators-Extended/issues/117
-fix: https://github.com/laracasts/Laravel-5-Generators-Extended/pull/120/files

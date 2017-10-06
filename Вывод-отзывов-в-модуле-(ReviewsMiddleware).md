@@ -2,7 +2,7 @@
 ## Вывод модуля новых опубликованных отзывов
 
 ### Подключение Middleware
-Добавьте подключение через routes.php, либо подключите в секцию web в app/Http/**Kernel.php**
+Добавьте подключение через routes/**web.php**, либо подключите в секцию web в app/Http/**Kernel.php**
 ```
 Larrock\ComponentReviews\Middleware\ReviewsMiddleware::class
 ```

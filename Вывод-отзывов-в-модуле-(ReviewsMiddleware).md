@@ -21,3 +21,13 @@ Larrock\ComponentReviews\Middleware\ReviewsMiddleware::class
 	@include('larrock::front.modules.reviews.list-comments-slider')
 @endif
 ```
+
+### Изменение количества выводимых отзывов
+Создайте в config/**larrock.php** и измените значение **take**
+```php
+'reviews' => [
+        'module' => [
+            'take' => 10
+        ]
+    ]
+```

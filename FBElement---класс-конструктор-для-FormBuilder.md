@@ -1,3 +1,4 @@
+
 Класс FBElement используется для определения настроек полей компонента внутри [FormBuilder](https://github.com/Fanamurov/larrock-core/wiki/FormBuilder)
 
 ### Базовые методы:
@@ -46,3 +47,4 @@
 **FormSelect, FormSelectKey**
 * setOptions($options) - передача массива со значениями полей в виде ассоциативного массива в виде ключ:значение (имя значения поля для сохранения:выводимое значение для пользователя)
 * setOptionsTitle($row) - какое значение из массива options показывать пользователям (например, сохраняем по id, а показываем title из материала по setConnect())
+* setOptionsKey($row) - какое поле использовать в качестве value у select

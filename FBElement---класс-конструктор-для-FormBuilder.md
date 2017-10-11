@@ -14,7 +14,7 @@
 * setCssClass($class) - назначить css-класс для поля в админке (например .not-editor для textarea для отключения редактора)
 * setTab($tab_name, $tab_title) - в каком табе редактирования выводить поле
 * setHelp($help) - текстовое пояснение для поля
-* setConnect($model, $relation_name = NULL) - установить связь поля с моделью и методом получения данных по модели
+* setConnect($model, $relation_name = NULL, $group_by = NULL) - установить связь поля с моделью и методом получения данных по модели, где $model - класс модели, $relation_name - имя связи из модели, $group_by - группировать значения по полю
 * setWhereConnect($key, $value) - установить фильтрацию для получаемых по setConnect данным
 * setAttached() - поле должно использовать метод attached
 * setFrontPlace($place) - в каком блоке на фронте выводить поле

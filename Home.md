@@ -83,9 +83,9 @@
        
 5. Run artisan command:
   ```sh
+  $ php artisan larrock:updateEnv
   $ php artisan larrock:check
   ```
-  And follow the tips for setting third-party dependencies
   
   
 6. Run Larrock migrations

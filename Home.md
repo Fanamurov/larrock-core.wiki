@@ -7,7 +7,7 @@
 
 В основе проекта ядро CMS (LarrockCore), устанавливаемое в дополнение к laravel версии >=5.5 и пакеты компонентов (дополнений к LarrockCore).
 
-**Внимание! LarrockCMS версии 0.2.x требует Mysql версии не ниже 5.7! Для работы с более старыми версиями используйте ветку 0.1.x.**
+**Внимание! LarrockCMS версии >=0.2.x требует Mysql версии не ниже 5.7! Для работы с более старыми версиями используйте ветку 0.1.x.**
 
 **Компоненты поставляемые вместе с главным пакетом larrock-core:**
 
@@ -38,7 +38,6 @@
 - "[barryvdh/laravel-ide-helper](https://github.com/barryvdh/laravel-ide-helper)": "~2.1",
 - "[proengsoft/laravel-jsvalidation](https://github.com/proengsoft/laravel-jsvalidation)": "^1.5",
 - "[albertcht/invisible-recaptcha](https://github.com/albertcht/invisible-recaptcha)": "^1.7",
-- "[prologue/alerts](https://github.com/prologuephp/alerts)": "^0.4.1",
 - "[davejamesmiller/laravel-breadcrumbs](https://github.com/davejamesmiller/laravel-breadcrumbs)": "^4.0",
 - "[intervention/image](https://github.com/Intervention/image)": "^2.3",
 - "[nicolaslopezj/searchable](https://github.com/nicolaslopezj/searchable)": "^1.9",
@@ -64,15 +63,8 @@
   ```php
   'providers' => [
     ...
-    \Prologue\Alerts\AlertsServiceProvider::class,
     Ultraware\Roles\RolesServiceProvider::class,
     ...
-  ]
-  
-  'aliases' => [
-      ...
-      'Alert' => \Prologue\Alerts\Facades\Alert::class,
-      ...
   ]
   ```
 
@@ -89,12 +81,21 @@
   
   
 6. Run Larrock migrations
+  Laravel 5.4: Specified key was too long error (https://laravel-news.com/laravel-5-4-key-too-long-error)
+  **AppServiceProvider.php**
+  
+  ```php
+  use Illuminate\Support\Facades\Schema;
+  
+  public function boot()
+  {
+      Schema::defaultStringLength(191);
+  }
+  ```
+  
   ```sh
   $ php artisan migrate
   ```
-  
-*If error: Specified key was too long error (https://laravel-news.com/laravel-5-4-key-too-long-error)*
-  
   Add admin user
   ```sh
   $ php artisan db:seed --class="Larrock\ComponentUsers\Database\Seeds\UsersTableSeeder"

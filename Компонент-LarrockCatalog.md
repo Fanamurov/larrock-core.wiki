@@ -1,3 +1,4 @@
+
 #### Depends
 - fanamurov/larrock-core
 - fanamurov/larrock-category
@@ -41,6 +42,8 @@ return [
 		'DefaultItemsOnPage' => 36, //Кол-во товаров на странице раздела по-умолчанию
 	
 		'ShowItemPage' => true, //Если true - показывать ссылки на страницу товара
+		'DescriptionCatalogItemLink' => TRUE, //Если true - показывать прилинкованные описания для страницы товара
+        'DescriptionCatalogCategoryLink' => TRUE, //Если true - показывать прилинкованные описания для страницы раздела каталога
 	
 	    'modules' => [
 	        'sortCost' => TRUE, //Показывать модуль сортировки

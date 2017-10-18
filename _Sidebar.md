@@ -1,5 +1,6 @@
 
 
+
  - [LarrockCMS: install](https://github.com/Fanamurov/larrock-core/wiki)
  - First steps (первые шаги)
    - [Роуты (routes)](https://github.com/Fanamurov/larrock-core/wiki/%D0%A0%D0%BE%D1%83%D1%82%D1%8B-%28routes%29)
@@ -28,6 +29,7 @@
      - [LarrockCart](https://github.com/Fanamurov/larrock-core/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82-LarrockCart)
      - [LarrockDiscount](https://github.com/Fanamurov/larrock-core/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82-LarrockDiscount)
      - [LarrockWizard](https://github.com/Fanamurov/larrock-core/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82-LarrockWizard)
+	      - [Настройка полей импорта](https://github.com/Fanamurov/larrock-core/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BF%D0%BE%D0%BB%D0%B5%D0%B9-%D0%B8%D0%BC%D0%BF%D0%BE%D1%80%D1%82%D0%B0)
           - [Прайс для импорта каталога на сайт](https://github.com/Fanamurov/larrock-core/wiki/%D0%9F%D1%80%D0%B0%D0%B9%D1%81-%D0%B4%D0%BB%D1%8F-%D0%B8%D0%BC%D0%BF%D0%BE%D1%80%D1%82%D0%B0-%D0%BA%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%B3%D0%B0-%D0%BD%D0%B0-%D1%81%D0%B0%D0%B9%D1%82)
           - [Процесс импорта прайса, редактирование прайса](https://github.com/Fanamurov/larrock-core/wiki/%D0%9F%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81-%D0%B8%D0%BC%D0%BF%D0%BE%D1%80%D1%82%D0%B0-%D0%BF%D1%80%D0%B0%D0%B9%D1%81%D0%B0,-%D1%80%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D1%80%D0%B0%D0%B9%D1%81%D0%B0)
      - [LarrockReviews](https://github.com/Fanamurov/larrock-core/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82-LarrockReviews)

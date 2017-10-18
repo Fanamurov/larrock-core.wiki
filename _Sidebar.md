@@ -1,30 +1,28 @@
-
-
-
  - [LarrockCMS: install](https://github.com/Fanamurov/larrock-core/wiki)
- - First steps (первые шаги)
+ - Базовые знания
    - [Роуты (routes)](https://github.com/Fanamurov/larrock-core/wiki/%D0%A0%D0%BE%D1%83%D1%82%D1%8B-%28routes%29)
    - [Генерирование sitemap.xml карты сайта](https://github.com/Fanamurov/larrock-core/wiki/%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-sitemap.xml-%D0%BA%D0%B0%D1%80%D1%82%D1%8B-%D1%81%D0%B0%D0%B9%D1%82%D0%B0)
+   - [Artisan-команды](https://github.com/Fanamurov/larrock-core/wiki/Artisan-%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D1%8B)
  - Компоненты
      - [LarrockPages (core)](https://github.com/Fanamurov/larrock-core/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82-LarrockPages)
      - [LarrockMenu (core)](https://github.com/Fanamurov/larrock-core/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82-LarrockMenu)
-         - [Вывод меню на фронт (Компонент LarrockMenu)](https://github.com/Fanamurov/larrock-core/wiki/%D0%92%D1%8B%D0%B2%D0%BE%D0%B4-%D0%BC%D0%B5%D0%BD%D1%8E-%D0%BD%D0%B0-%D1%84%D1%80%D0%BE%D0%BD%D1%82-%28Middleware-AddMenuFront%29)
+         - [Вывод меню на фронт](https://github.com/Fanamurov/larrock-core/wiki/%D0%92%D1%8B%D0%B2%D0%BE%D0%B4-%D0%BC%D0%B5%D0%BD%D1%8E-%D0%BD%D0%B0-%D1%84%D1%80%D0%BE%D0%BD%D1%82-%28Middleware-AddMenuFront%29)
      - LarrockUsers (core)
          - Права и роли
      - [LarrockBlocks (core)](https://github.com/Fanamurov/larrock-core/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82-LarrockBlocks)
-         - [Вывод блоков в шаблоне (AddBlocksTemplate Middleware)](https://github.com/Fanamurov/larrock-core/wiki/%D0%92%D1%8B%D0%B2%D0%BE%D0%B4-%D0%B1%D0%BB%D0%BE%D0%BA%D0%BE%D0%B2-%D0%B2-%D1%88%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD%D0%B5-%28AddBlocksTemplate-Middleware%29)
+         - [Вывод блоков в шаблоне](https://github.com/Fanamurov/larrock-core/wiki/%D0%92%D1%8B%D0%B2%D0%BE%D0%B4-%D0%B1%D0%BB%D0%BE%D0%BA%D0%BE%D0%B2-%D0%B2-%D1%88%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD%D0%B5-%28AddBlocksTemplate-Middleware%29)
      - [LarrockContact (core)](https://github.com/Fanamurov/larrock-core/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82-LarrockContact)
          - [Вывод и редактирование форм](https://github.com/Fanamurov/larrock-core/wiki/%D0%92%D1%8B%D0%B2%D0%BE%D0%B4-%D0%B8-%D1%80%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D1%84%D0%BE%D1%80%D0%BC)
      - [LarrockAdminSeo (core)](https://github.com/Fanamurov/larrock-core/wiki/LarrockAdminSeo-%28core%29)
-         - [Вывод seo-данных (GetSeo Middleware)](https://github.com/Fanamurov/larrock-core/wiki/%D0%98%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-GetSeo-Middleware)
+         - [Вывод seo-данных](https://github.com/Fanamurov/larrock-core/wiki/%D0%98%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-GetSeo-Middleware)
      - [LarrockAdminSearch (core)](https://github.com/Fanamurov/larrock-core/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82-LarrockAdminSearch)
      - [LarrockFeed](https://github.com/Fanamurov/larrock-core/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82-LarrockFeed)
-         - [Плагин создания анонсов (addAnonsToModule)](https://github.com/Fanamurov/larrock-core/wiki/%D0%9F%D0%BB%D0%B0%D0%B3%D0%B8%D0%BD-%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F-%D0%B0%D0%BD%D0%BE%D0%BD%D1%81%D0%BE%D0%B2-%28addAnonsToModule%29)
+         - [Плагин создания анонсов](https://github.com/Fanamurov/larrock-core/wiki/%D0%9F%D0%BB%D0%B0%D0%B3%D0%B8%D0%BD-%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F-%D0%B0%D0%BD%D0%BE%D0%BD%D1%81%D0%BE%D0%B2-%28addAnonsToModule%29)
      - [LarrockCategory](https://github.com/Fanamurov/larrock-core/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82-LarrockCategory)
      - [LarrockCatalog](https://github.com/Fanamurov/larrock-core/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82-LarrockCatalog)
-         - [Поиск по каталогу с автоподсказчиком (CatalogSearch Middleware)](https://github.com/Fanamurov/larrock-core/wiki/%D0%9F%D0%BE%D0%B8%D1%81%D0%BA-%D0%BF%D0%BE-%D0%BA%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%B3%D1%83-%D1%81-%D0%B0%D0%B2%D1%82%D0%BE%D0%BF%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B7%D1%87%D0%B8%D0%BA%D0%BE%D0%BC-%28CatalogSearch-Middleware%29)
-         - [Вывод случайных товаров (RandomCatalogItems Middleware)](https://github.com/Fanamurov/larrock-core/wiki/%D0%92%D1%8B%D0%B2%D0%BE%D0%B4-%D1%81%D0%BB%D1%83%D1%87%D0%B0%D0%B9%D0%BD%D1%8B%D1%85-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%BE%D0%B2-%28RandomCatalogItems-Middleware%29)
-         - [Генерирование yml.xml карты каталога](https://github.com/Fanamurov/larrock-core/wiki/%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-yml.xml-%D0%BA%D0%B0%D1%80%D1%82%D1%8B-%D0%BA%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%B3%D0%B0)
+         - [Поиск по каталогу с автоподсказчиком](https://github.com/Fanamurov/larrock-core/wiki/%D0%9F%D0%BE%D0%B8%D1%81%D0%BA-%D0%BF%D0%BE-%D0%BA%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%B3%D1%83-%D1%81-%D0%B0%D0%B2%D1%82%D0%BE%D0%BF%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B7%D1%87%D0%B8%D0%BA%D0%BE%D0%BC-%28CatalogSearch-Middleware%29)
+         - [Вывод случайных товаров](https://github.com/Fanamurov/larrock-core/wiki/%D0%92%D1%8B%D0%B2%D0%BE%D0%B4-%D1%81%D0%BB%D1%83%D1%87%D0%B0%D0%B9%D0%BD%D1%8B%D1%85-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%BE%D0%B2-%28RandomCatalogItems-Middleware%29)
+         - [Генерирование yml.xml каталога](https://github.com/Fanamurov/larrock-core/wiki/%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-yml.xml-%D0%BA%D0%B0%D1%80%D1%82%D1%8B-%D0%BA%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%B3%D0%B0)
          - [Страницы описаний разделов и товаров](https://github.com/Fanamurov/larrock-core/wiki/%D0%A1%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%8B-%D0%BE%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B9-%D1%80%D0%B0%D0%B7%D0%B4%D0%B5%D0%BB%D0%BE%D0%B2-%D0%B8-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%BE%D0%B2)
      - [LarrockCart](https://github.com/Fanamurov/larrock-core/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82-LarrockCart)
      - [LarrockDiscount](https://github.com/Fanamurov/larrock-core/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82-LarrockDiscount)
@@ -33,13 +31,13 @@
           - [Прайс для импорта каталога на сайт](https://github.com/Fanamurov/larrock-core/wiki/%D0%9F%D1%80%D0%B0%D0%B9%D1%81-%D0%B4%D0%BB%D1%8F-%D0%B8%D0%BC%D0%BF%D0%BE%D1%80%D1%82%D0%B0-%D0%BA%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%B3%D0%B0-%D0%BD%D0%B0-%D1%81%D0%B0%D0%B9%D1%82)
           - [Процесс импорта прайса, редактирование прайса](https://github.com/Fanamurov/larrock-core/wiki/%D0%9F%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81-%D0%B8%D0%BC%D0%BF%D0%BE%D1%80%D1%82%D0%B0-%D0%BF%D1%80%D0%B0%D0%B9%D1%81%D0%B0,-%D1%80%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D1%80%D0%B0%D0%B9%D1%81%D0%B0)
      - [LarrockReviews](https://github.com/Fanamurov/larrock-core/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82-LarrockReviews)
-	     - [Вывод отзывов в модуле (ReviewsMiddleware)](https://github.com/Fanamurov/larrock-core/wiki/%D0%92%D1%8B%D0%B2%D0%BE%D0%B4-%D0%BE%D1%82%D0%B7%D1%8B%D0%B2%D0%BE%D0%B2-%D0%B2-%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D0%B5-%28ReviewsMiddleware%29)
+	     - [Вывод отзывов в модуле](https://github.com/Fanamurov/larrock-core/wiki/%D0%92%D1%8B%D0%B2%D0%BE%D0%B4-%D0%BE%D1%82%D0%B7%D1%8B%D0%B2%D0%BE%D0%B2-%D0%B2-%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D0%B5-%28ReviewsMiddleware%29)
      - [LarrockSmartbanners](https://github.com/Fanamurov/larrock-core/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82-LarrockSmartbanners)
  - Плагины
-	 - [Плагин addPluginImages (загрузка и вывод изображений)](https://github.com/Fanamurov/larrock-core/wiki/%D0%9F%D0%BB%D0%B0%D0%B3%D0%B8%D0%BD-addPluginImages-%28%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B0-%D0%B8-%D0%B2%D1%8B%D0%B2%D0%BE%D0%B4-%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9%29)
-	 - [Плагин addPluginFiles (загрузка и вывод файлов)](https://github.com/Fanamurov/larrock-core/wiki/%D0%9F%D0%BB%D0%B0%D0%B3%D0%B8%D0%BD-addPluginFiles-%28%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B0-%D0%B8-%D0%B2%D1%8B%D0%B2%D0%BE%D0%B4-%D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%29) 
- - Основы
-     - [Components (Компоненты)](https://github.com/Fanamurov/larrock-core/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82%D1%8B-%28Components%29)
+	 - [Загрузка и вывод изображений](https://github.com/Fanamurov/larrock-core/wiki/%D0%9F%D0%BB%D0%B0%D0%B3%D0%B8%D0%BD-addPluginImages-%28%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B0-%D0%B8-%D0%B2%D1%8B%D0%B2%D0%BE%D0%B4-%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9%29)
+	 - [Загрузка и вывод файлов](https://github.com/Fanamurov/larrock-core/wiki/%D0%9F%D0%BB%D0%B0%D0%B3%D0%B8%D0%BD-addPluginFiles-%28%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B0-%D0%B8-%D0%B2%D1%8B%D0%B2%D0%BE%D0%B4-%D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%29) 
+ - Основы компонентов
+     - [Методы компонентов](https://github.com/Fanamurov/larrock-core/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82%D1%8B-%28Components%29)
      - [Переназначение настроек компонентов (изменение Component и Model)](https://github.com/Fanamurov/larrock-core/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D0%BD%D0%B0%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BA-%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82%D0%BE%D0%B2-%28%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-Component-%D0%B8-Model%29)
      - [Переназначение контроллеров компонентов](https://github.com/Fanamurov/larrock-core/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D0%BD%D0%B0%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D0%BB%D0%B5%D1%80%D0%BE%D0%B2-%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82%D0%BE%D0%B2)
      - [Добавление панелей компонентов на Dashboard](https://github.com/Fanamurov/larrock-core/wiki/%D0%94%D0%BE%D0%B1%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B0%D0%BD%D0%B5%D0%BB%D0%B5%D0%B9-%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-Dashboard)

@@ -43,8 +43,7 @@
 - "[intervention/image](https://github.com/Intervention/image)": "^2.3",
 - "[nicolaslopezj/searchable](https://github.com/nicolaslopezj/searchable)": "^1.9",
 - "[spatie/laravel-medialibrary](https://github.com/spatie/laravel-medialibrary)": "^6.0.0",
-- "[kix/mdash](https://github.com/kix/mdash-bundle)": "^0.5.4",
-- "[ultraware/roles](https://github.com/ultraware/roles)": "^5.4"
+- "[kix/mdash](https://github.com/kix/mdash-bundle)": "^0.5.4"
 
 
 

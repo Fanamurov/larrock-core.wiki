@@ -39,4 +39,4 @@
   ```
 
 ## START
-http://yousite/admin/reviews
+http://yousite/admin/discount

@@ -84,6 +84,10 @@ $app->bind('path.public', function() {
   ```sh
   $ php artisan larrock:manager
   ```
+  or use composer
+  ```sh
+  $ composer require fanamurov/larrock-*name*
+  ```
   
 ### ASSETS: BOWER COMPONENTS FOR TEMPLATES
 ```sh
